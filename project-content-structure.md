@@ -5,6 +5,11 @@
      |-- characters
           |-- player
           |-- npcs
+     |-- effects
+     |-- materials
+     |-- placeables
+          |-- pickups
+          |-- furniture
      |-- scenes
      |-- scripts
           |-- core
@@ -12,11 +17,6 @@
                |-- interactables
                |-- pickups
                |-- weapons
-     |-- effects
-     |-- materials
-     |-- placeables
-          |-- pickups
-          |-- furniture
      |-- tools
           |-- woodaxe
           |-- hammer
