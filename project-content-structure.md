@@ -1,8 +1,8 @@
 # Example Project Structure
 
-|-- res://
-     |-- assets
-     |-- characters
+|-- res://<br />
+     |-- assets<br />
+     |-- characters<br />
           |-- player
           |-- npcs
      |-- scenes
