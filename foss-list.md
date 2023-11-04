@@ -15,7 +15,7 @@
 |[GDevelop](https://gdevelop.io/)||||X|X|X||X|Javascript||MIT
 |[jMonkey](https://jmonkeyengine.org/)|||||||X|X|Java|-|[BSD](https://jmonkeyengine.org/license/)|
 |[Monogame](https://www.monogame.net/)|X|X|X|X |X||||C#|||
-|[O3DE](https://o3de.org/)|X|X|X|X|X||X|X|C++,py,lua|X|[CCA 4.0](https://lfprojects.org/policies/terms-of-use/)
+|[O3DE](https://o3de.org/)|X|X|X|X|X||X|X|C++,<br />Python,<br />lua|X|[CCA 4.0](https://lfprojects.org/policies/terms-of-use/)
 |[Panda3D](https://www.panda3d.org/)|||||||X||||
 |[Stride](https://www.stride3d.net/)|X|-|X|X||X|X|X|C#|X|[GNU](https://www.stride3d.net/faq/)|
 |[Solar2D](https://solar2d.com/)||||||||X|||
